@@ -1,0 +1,31 @@
+Representação,Classe,n_obb,n_novas,n_total,elegivel,n_splits,k_eff,kNN_BalAcc_origem
+Espaço Original,Denso Grande,11,2,13,True,2,6,0.5
+Espaço Original,Denso Medio,96,99,195,True,5,10,0.9544736842105263
+Espaço Original,Denso Pequeno,6,18,24,True,5,10,0.5
+Espaço Original,Distribuido Grande,8,5,13,True,5,10,0.5
+Espaço Original,Distribuido Medio,124,540,664,True,5,10,0.9676666666666666
+Espaço Original,Distribuido Pequeno,32,69,101,True,5,10,0.9761904761904763
+PCA,Denso Grande,11,2,13,True,2,6,0.5
+PCA,Denso Medio,96,99,195,True,5,10,0.943157894736842
+PCA,Denso Pequeno,6,18,24,True,5,10,0.5
+PCA,Distribuido Grande,8,5,13,True,5,10,0.5
+PCA,Distribuido Medio,124,540,664,True,5,10,0.8409444444444446
+PCA,Distribuido Pequeno,32,69,101,True,5,10,0.9523809523809523
+t-SNE,Denso Grande,11,2,13,True,2,6,0.5
+t-SNE,Denso Medio,96,99,195,True,5,10,0.9542105263157893
+t-SNE,Denso Pequeno,6,18,24,True,5,10,0.5
+t-SNE,Distribuido Grande,8,5,13,True,5,10,0.5
+t-SNE,Distribuido Medio,124,540,664,True,5,10,0.9669074074074075
+t-SNE,Distribuido Pequeno,32,69,101,True,5,10,0.95
+UMAP,Denso Grande,11,2,13,True,2,6,0.5
+UMAP,Denso Medio,96,99,195,True,5,10,0.9594736842105263
+UMAP,Denso Pequeno,6,18,24,True,5,10,0.5
+UMAP,Distribuido Grande,8,5,13,True,5,10,0.5
+UMAP,Distribuido Medio,124,540,664,True,5,10,0.9678333333333333
+UMAP,Distribuido Pequeno,32,69,101,True,5,10,1.0
+VAE,Denso Grande,11,2,13,True,2,6,0.5
+VAE,Denso Medio,96,99,195,True,5,10,0.9394736842105263
+VAE,Denso Pequeno,6,18,24,True,5,10,0.5
+VAE,Distribuido Grande,8,5,13,True,5,10,0.5
+VAE,Distribuido Medio,124,540,664,True,5,10,0.9210185185185186
+VAE,Distribuido Pequeno,32,69,101,True,5,10,0.9714285714285715

@@ -1,0 +1,93 @@
+{
+  "seed": 42,
+  "robustness_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "run_beta_supplement": true,
+  "device": "cuda",
+  "base_config": {
+    "seed": 42,
+    "robustness_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "vae": {
+      "latent_dim": 2,
+      "activation": "GELU",
+      "dropout": 0.1,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 64,
+      "epochs": 200,
+      "val_size": 0.15,
+      "beta_val": 1.0,
+      "kl_warmup_epochs": 40,
+      "logvar_clip": [
+        -10.0,
+        10.0
+      ]
+    },
+    "pca": {
+      "n_components": 2,
+      "svd_solver": "full",
+      "random_state": 42
+    },
+    "tsne": {
+      "n_components": 2,
+      "perplexity": 30,
+      "init": "pca",
+      "learning_rate": "auto",
+      "random_state": 42
+    },
+    "umap": {
+      "n_components": 2,
+      "n_neighbors": 15,
+      "min_dist": 0.1,
+      "metric": "euclidean",
+      "random_state": 42
+    },
+    "avaliacao": {
+      "trustworthiness_n_neighbors": 10,
+      "knn_n_neighbors": 10,
+      "knn_sensitivity_k": 5,
+      "knn_cv_folds": 5
+    }
+  },
+  "model_specs": {
+    "yolo": {
+      "label": "YOLO Treinado",
+      "parquet": "features_yolo.parquet",
+      "expected_dim": 2048,
+      "hidden_dims": [
+        512,
+        128
+      ]
+    },
+    "dino_base": {
+      "label": "DINOv3 Base",
+      "parquet": "features_dino_base.parquet",
+      "expected_dim": 768,
+      "hidden_dims": [
+        256,
+        64
+      ]
+    }
+  },
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "umap_learn": "0.5.12",
+    "pyarrow": "23.0.1"
+  }
+}
